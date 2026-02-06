@@ -1,0 +1,8 @@
+Scan completed: 4 devices found (2.55s)
+
+IP              MAC                VENDOR               HOSTNAME
+----------------------------------------------------------------------
+192.168.1.1     a8:02:db:2f:72:33  zte corporation      hgw.local
+192.168.1.41    7e:17:98:01:be:39  Unknown              192.168.1.41
+192.168.1.51    1c:bf:c0:ca:cf:5d  Chongqing Fugui Electronics Co.,Ltd. DESKTOP-0VLK6V5.local  <-- THIS IS ME
+192.168.1.54    ec:be:5f:a8:0b:91  Vestel Elektronik San ve Tic. A.Ş. 192.168.1.54

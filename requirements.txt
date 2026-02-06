@@ -1,0 +1,4 @@
+getmac
+scapy
+manuf
+colorama
